@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+state.txt
+state.txt.tmp
+notifier.log
